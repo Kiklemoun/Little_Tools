@@ -1,0 +1,19 @@
+# python==3.11.14
+
+# UI 框架
+
+PyQt5>=5.15.0
+
+# 文本处理与导出
+jieba>=0.42.1
+python-docx>=0.8.11
+
+# 数据可视化与网络图
+matplotlib>=3.3.0
+wordcloud>=1.8.0
+networkx>=2.5
+pyvis>=0.3.1
+
+
+# 打包工具 (供开发者自行打包使用)
+pyinstaller>=5.0

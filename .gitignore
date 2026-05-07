@@ -1,0 +1,17 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略打包生成的临时文件夹和文件
+build/
+dist/
+*.spec
+
+# 忽略本地生成的数据库和分析报告（保护隐私）
+*.db
+*.html
+*.png
+*.docx
+
+# 忽略打包好的压缩包（我们会把它放到 Release 里）
+*.zip
